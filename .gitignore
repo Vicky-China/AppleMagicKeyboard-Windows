@@ -1,0 +1,27 @@
+# build artifacts
+*.sys
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+
+# logs & dumps
+*.log
+*.dmp
+*.etl
+*.txt
+
+# local tooling
+release/
+bootcamp/
+dumps/
+7zip/
+usbpcap/
+usb/
+mk/
+keymagic/
+magicu/
+*.cer
+*.pfx
