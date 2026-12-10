@@ -1,27 +1,9 @@
-# build artifacts
-*.sys
+# build intermediates only -- delivered .sys/.exe are committed on purpose
 *.obj
 *.pdb
 *.ilk
-*.exe
-*.dll
-*.lib
-
-# logs & dumps
 *.log
 *.dmp
 *.etl
-*.txt
-
-# local tooling
-release/
-bootcamp/
-dumps/
-7zip/
-usbpcap/
-usb/
-mk/
-keymagic/
-magicu/
 *.cer
 *.pfx
